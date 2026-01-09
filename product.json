@@ -1,0 +1,51 @@
+
+    [
+        {
+            "id": 1,
+            "name": "Double Beef Burger",
+            "price": "$200",
+            "image": "image/burger.png"
+        },
+        {
+            "id": 2,
+            "name": "Cheese Burst Pizza",
+            "price": "$350",
+            "image": "image/pizza.png"
+        },
+        {
+            "id": 3,
+            "name": "Grilled Sandwich",
+            "price": "$120",
+            "image": "image/sandwich.png"
+        },
+        {
+            "id": 4,
+            "name": "French Fries Large",
+            "price": "$150",
+            "image": "image/chicken-roll.png"
+        },
+        {
+            "id": 5,
+            "name": "Veg Wrap",
+            "price": "$180",
+            "image": "image/fried-chicken.png"
+        },
+        {
+            "id": 6,
+            "name": "Cold Coffee",
+            "price": "$90",
+            "image": "image/lasagna.png"
+        },
+        {
+            "id": 7,
+            "name": "Chicken Nuggets",
+            "price": "$160",
+            "image": "image/spaghetti.png"
+        },
+        {
+            "id": 8,
+            "name": "Chocolate Milkshake",
+            "price": "$110",
+            "image": "image/spring-roll.png"
+        }
+    ]

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+</head>
+
+<body>
+    <div id="loader">
+        <canvas id="particles"></canvas>
+        <div class="loader-card">
+            <div class="spinner"></div>
+            <div class="progress-text">0%</div>
+            <p class="loader-text">Preparing your tasty order...</p>
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+  <div id="content" >
+
+
+
+
+
+
+    <!-- HEADER PART -->
+    <header>
+        <nav class="nav flex between wrapper">
+            <a href="#" class="logo">Tastemaker</a>
+
+            <!-- DESKTOP MENU -->
+            <ul class="navlist flex between gap">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="da flex gapp">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+
+                <a href="#" class="btn">Sign in &nbsp;&nbsp;
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+
+                <a href="#" class="hamburger"><i class="fa-solid fa-bars"></i></a>
+                <a href="#" class="hamburger-close" style="display:none;"><i class="fa-solid fa-xmark"></i></a>
+            </div>
+
+            <!-- MOBILE MENU -->
+            <ul class="mobile-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li>
+                    <a href="#" class="btn">Sign in &nbsp;&nbsp;
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    </a>
+                </li>
+                <li><a href="#" class="btn close">Close</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+        <section>
+            <div class="hero-section flex wrapper gap-4">
+                <div class="content">
+                    <h1>Food You Love, Delivered Fast to Your <span>Door</span></h1>
+
+                    <p class="para">We deliver fresh, tasty meals straight to your doorstep.</p>
+
+                    <div class="flex gapp">
+                        <a href="#" class="btn">Order Now</a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="image-container">
+                    <img src="image/delivery-boy.png" alt="Delivery Boy">
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICE SECTION -->
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Our Services</h5>
+                    <h2>How Does It Work</h2>
+                </div>
+
+                <div class="flex text-center gappp mt-4">
+                    <div class="service-card">
+                        <div class="image-container">
+                            <img src="image/easy-to-order.png">
+                        </div>
+                        <h3>Easy to Order</h3>
+                        <p>You only need a few steps to order your <br>favorite meal.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="image-container">
+                            <img src="image/best-quality.png">
+                        </div>
+                        <h3>Best Quality</h3>
+                        <p>We ensure hygienic, fresh, and premium<br> food quality.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="image-container">
+                            <img src="image/fast-delivery.png">
+                        </div>
+                        <h3>Fast Delivery</h3>
+                        <p>Quick and reliable delivery to satisfy your hunger.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU SECTION -->
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Our Menu</h5>
+                    <h2>The Most Popular</h2>
+                </div>
+
+                <div class="card-list text-center flex mt-4 gapp"></div>
+
+                <!-- CART TABLE -->
+                <div class="cart-tab">
+                    <h4>Your Cart</h4>
+                    <div class="cart-list"></div>
+
+                    <div class="total-container">
+                        <h4>Total:</h4>
+                        <h4 class="cart-total">$0.00</h4>
+                    </div>
+
+                    <div class="btn-container flex gapp">
+                        <a href="#" class="btn close-btn">Close</a>
+                        <a href="#" class="btn">Check Out</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REVIEW SECTION -->
+        <section>
+            <div class="wrapper p-top flex gap">
+                <div class="image-container">
+                    <img src="image/delivery-boy-with-phone.png">
+                </div>
+
+                <div class="review-container">
+                    <h5>Customer Reviews</h5>
+                    <h2>What They Say?</h2>
+
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper mt-4">
+                            <div class="swiper-slide">
+                                <div class="flex gapp">
+                                    <div class="profile"><img src="image/profile1.jpeg"></div>
+                                    <div>
+                                        <h4>Guy Hawkins</h4>
+                                        <div class="stars mt-half">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="para">Great service and delicious food every time!</p>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="flex gapp">
+                                    <div class="profile"><img src="image/profile3.jpeg"></div>
+                                    <div>
+                                        <h4>Olivia Pion</h4>
+                                        <div class="stars mt-half"><i class="fa-solid fa-star"></i></div>
+                                    </div>
+                                </div>
+                                <p class="para">Amazing experience, super fast delivery!</p>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="flex gapp">
+                                    <div class="profile"><img src="image/profile2.jpeg"></div>
+                                    <div>
+                                        <h4>David Norton</h4>
+                                        <div class="stars mt-half"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                    </div>
+                                </div>
+                                <p class="para">Order in seconds, delivered hot and fresh!</p>
+                            </div>
+                        </div>
+
+                        <div class="flex between">
+                            <a href="#" class="arrow" id="prev"><i class="fa-solid fa-arrow-left"></i></a>
+                            <a href="#" class="arrow" id="next"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- APPLICATION SECTION -->
+        <section>
+            <div class="wrapper p-top">
+                <div class="app-container flex between">
+                    <div class="image-container">
+                        <img src="image/mobile-app.png">
+                    </div>
+
+                    <div class="content">
+                        <h5>Our App</h5>
+                        <h2>The Easiest Way to Order Your Favorite Food</h2>
+                        <p class="para">Enjoy seamless ordering, fast delivery, and exciting offers all in one app.</p>
+                        <a href="#" class="btn">Get the App</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUBSCRIBE SECTION -->
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Subscribe Now</h5>
+                    <h2>Subscribe to Our Newsletter</h2>
+                    <p class="para m-auto mt-4">
+                        Stay updated with the latest food offers and exciting deals.
+                    </p>
+
+                    <label class="input-container flex mt-4 m-auto">
+                        <input type="email" name="email" id="email" placeholder="Enter your email address"
+                            autocomplete="off">
+                        <a href="#" class="btn">Subscribe</a>
+                    </label>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer>
+        <div class="footer-container">
+            <div class="flex wrapper gap-4">
+                <div class="footer-wrapper">
+                    <a href="#" class="logo">Tastemaker.</a>
+                    <p class="mt-2">
+                        Bringing happiness to your plate with quick and reliable food delivery.
+                    </p>
+
+                    <div class="flex gapp mt-2">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>Quick Links</h4>
+                    </li>
+                    <li class="mt-half"><a href="#" class="footer-link">Veg Meals</a></li>
+                    <li class="mt-half"><a href="#" class="footer-link">Non-Veg</a></li>
+                    <li class="mt-half"><a href="#" class="footer-link">Snacks</a></li>
+                    <li class="mt-half"><a href="#" class="footer-link">Beverages</a></li>
+                </ul>
+
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>About Company</h4>
+                    </li>
+                    <li class="mt-half"><a href="#" class="footer-link">Our Story</a></li>
+                    <li class="mt-half"><a href="#" class="footer-link">Careers</a></li>
+                    <li class="mt-half"><a href="#" class="footer-link">Partners</a></li>
+                    <li class="mt-half"><a href="#" class="footer-link">Terms & Conditions</a></li>
+                </ul>
+
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>Customer Support</h4>
+                    </li>
+                    <li class="mt-half"><a href="#" class="footer-link">Help Center</a></li>
+                    <li class="mt-half"><a href="#" class="footer-link">Refund Policy</a></li>
+                    <li class="mt-half"><a href="#" class="footer-link">Privacy Policy</a></li>
+                    <li class="mt-half"><a href="#" class="footer-link">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+</body>
+
+</html>
